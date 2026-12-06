@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Arabian Snail Perfumes | Golden Series Unisex Perfumes, 30ML</title>
+  <meta name="description"
+    content="Shop six unisex Extrait de Parfum fragrances from the Arabian Snail Golden Series. 30ML bottles at ₹499. Build your bag and order directly on WhatsApp.">
+  <meta name="theme-color" content="#0f1311">
+  <meta property="og:title" content="Arabian Snail Perfumes | Golden Series">
+  <meta property="og:description" content="Six signature unisex fragrances. 30ML Extrait de Parfum, ₹499.">
+  <meta property="og:type" content="website">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Jost:wght@300;400;500;600&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <div class="intro-curtain" id="introCurtain" aria-hidden="true">
+    <div class="intro-crest">
+      <div class="intro-ring">
+        <svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="#f4d898" stroke-width="1.3">
+          <path d="M12 3l2.2 4.8 5.3.7-3.9 3.6 1 5.2L12 14.8 7.4 17.3l1-5.2-3.9-3.6 5.3-.7z" />
+        </svg>
+      </div>
+      <h2>ARABIAN SNAIL</h2>
+      <p>Golden Series · Extrait de Parfum</p>
+    </div>
+  </div>
+
+  <canvas id="auraCanvas" aria-hidden="true"></canvas>
+
+  <header class="header" id="header">
+    <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+    <nav class="nav container" aria-label="Main navigation">
+      <a href="#home" class="logo"><span>Arabian Snail</span><small>Perfumes</small></a>
+      <ul class="nav-links">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#collection">Collection</a></li>
+        <li><a href="#about">Story</a></li>
+        <li><a href="#contact">Support</a></li>
+      </ul>
+      <div class="nav-actions">
+        <button class="pill-btn cart-trigger" id="cartBtn" type="button" aria-label="Open cart">
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M3 4h2l2.4 11h10.2L20 7H6M9 20h.01M17 20h.01" />
+          </svg>
+          <span>Bag</span>
+          <span class="badge cart-count" hidden>0</span>
+        </button>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-halo" aria-hidden="true"></div>
+      <div class="container hero-grid">
+        <div class="hero-text">
+          <p class="eyebrow"><span class="eyebrow-line"></span> The Golden Series · 30ML Extrait</p>
+          <h1 class="serif">Make it<br>unmistakably <em>you.</em></h1>
+          <div class="hero-meta-bar">
+            <strong>₹499</strong> each <i></i> <span>30ML Extrait de Parfum</span> <i></i> <span>Direct WhatsApp
+              Order</span>
+          </div>
+          <div class="button-row">
+            <a href="#collection" class="btn btn-gold">Explore Collection <span aria-hidden="true">↗</span></a>
+          </div>
+        </div>
+
+        <div class="hero-stage">
+          <div class="stage-top">
+            <span>01 — 06 · GOLDEN SERIES</span>
+            <span>HYDERABAD</span>
+          </div>
+          <div class="hero-arches" id="heroArches">
+            <button type="button" class="hero-arch" data-hero-index="1" aria-label="Preview SAF">
+              <img src="images/perfume-2.png" alt="SAF perfume bottle">
+              <span class="arch-tag">SAF</span>
+            </button>
+            <button type="button" class="hero-arch" data-hero-index="3" aria-label="Preview MT. FUJI">
+              <img src="images/perfume-4.png" alt="MT. FUJI perfume bottle">
+              <span class="arch-tag">MT. FUJI</span>
+            </button>
+            <button type="button" class="hero-arch" data-hero-index="5" aria-label="Preview SILK VALLEY">
+              <img src="images/perfume-6.png" alt="SILK VALLEY perfume bottle">
+              <span class="arch-tag">SILK VALLEY</span>
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-ivory" id="collection">
+      <div class="container">
+        <div class="section-head reveal">
+          <h2>Meet the Golden Series</h2>
+        </div>
+
+        <div class="mood-filters" role="group" aria-label="Filter scents by mood">
+          <button class="filter-chip active" type="button" data-filter="all">All Six</button>
+          <button class="filter-chip" type="button" data-filter="fresh">Fresh &amp; Mist</button>
+          <button class="filter-chip" type="button" data-filter="floral">Floral &amp; Velvet</button>
+          <button class="filter-chip" type="button" data-filter="amber">Amber &amp; Dusk</button>
+        </div>
+
+        <div class="product-grid" id="productGrid"></div>
+        <noscript>
+          <p style="text-align:center;margin-top:24px">Please enable JavaScript to browse our perfumes.</p>
+        </noscript>
+      </div>
+    </section>
+
+    <section class="section section-ivory" id="about">
+      <div class="container story-grid">
+        <figure class="story-frame reveal">
+          <img src="images/perfume-5.png" alt="SILENT VIBE perfume bottle" loading="lazy">
+          <div class="story-seal"><span>Golden<br>Series<br>30ML</span></div>
+        </figure>
+        <div class="story-copy reveal">
+          <h2>Arabian Snail <em>Perfumes</em></h2>
+          <p>Hyderabad-based unisex Extrait de Parfum.</p>
+          <div class="button-row">
+            <a href="#collection" class="btn btn-gold">Shop All Six</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="how">
+      <div class="container">
+        <div class="section-head reveal">
+          <h2>How to Order</h2>
+        </div>
+        <ol class="steps-grid">
+          <li class="step-card reveal">
+            <span class="step-num">01</span>
+            <h3>Choose your scents</h3>
+            <p>Add bottles to your bag or order a single bottle.</p>
+          </li>
+          <li class="step-card reveal">
+            <span class="step-num">02</span>
+            <h3>Add delivery address</h3>
+            <p>Enter the address for your order.</p>
+          </li>
+          <li class="step-card reveal">
+            <span class="step-num">03</span>
+            <h3>Send on WhatsApp</h3>
+            <p>Confirm and send your pre-filled order.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="section contact-band" id="contact">
+      <div class="container reveal">
+        <h2 class="serif" style="font-size:clamp(2.3rem,5vw,3.6rem)">Support</h2>
+        <p class="contact-phone serif">+91 80199 35683</p>
+        <div class="button-row" style="justify-content:center">
+          <a class="btn btn-gold js-contact" href="https://wa.me/918019935683" target="_blank" rel="noopener">Chat on
+            WhatsApp</a>
+          <a class="btn btn-outline" href="https://www.instagram.com/_arabiansnail" target="_blank"
+            rel="noopener">Instagram @_arabiansnail</a>
+        </div>
+        <address style="max-width:520px;margin:24px auto 0;color:var(--muted);font-size:0.84rem">
+          1-1-401/1/1, Sirish Enclave, New Bakaram, Gandhi Nagar, Kavadiguda, Musheerabad Mandal, Hyderabad, Telangana -
+          500080
+        </address>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <p class="logo"><span>Arabian Snail</span><small>Perfumes</small></p>
+        </div>
+        <nav aria-label="Footer links">
+          <h3>Explore</h3>
+          <a href="#home">Home</a>
+          <a href="#collection">Collection</a>
+          <a href="#about">Story</a>
+        </nav>
+        <div>
+          <h3>Connect</h3>
+          <a class="js-contact" href="https://wa.me/918019935683" target="_blank" rel="noopener">WhatsApp +91 80199
+            35683</a>
+          <a href="https://www.instagram.com/_arabiansnail" target="_blank" rel="noopener">Instagram @_arabiansnail</a>
+        </div>
+      </div>
+      <p class="copyright">&copy; <span id="year">2026</span> Arabian Snail Perfumes. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <nav class="bottom-nav" aria-label="Mobile navigation">
+    <a href="#home"><svg viewBox="0 0 24 24">
+        <path d="M4 11l8-7 8 7v9H4z" />
+      </svg>Home</a>
+    <a href="#collection"><svg viewBox="0 0 24 24">
+        <path d="M9 3h6v5H9zM10 8v2H8a2 2 0 00-2 2v9h12v-9a2 2 0 00-2-2h-2V8" />
+      </svg>Shop</a>
+    <button type="button" id="cartBtn2"><svg viewBox="0 0 24 24">
+        <path d="M3 4h2l2.4 11h10.2L20 7H6" />
+      </svg>Bag<span class="badge cart-count" hidden>0</span></button>
+  </nav>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <dialog class="modal" id="cartDialog" aria-label="Your shopping bag">
+    <button class="modal-close" data-close type="button" aria-label="Close">&times;</button>
+    <p class="eyebrow" style="margin-bottom:6px">Your Selection</p>
+    <h3 class="serif" style="font-size:1.9rem;color:var(--gold-bright)">Shopping Bag</h3>
+    <div id="cartItems"></div>
+    <div class="cart-total-row"><span>Total</span><strong id="cartTotal">₹0</strong></div>
+    <button class="btn btn-gold" id="waCartBtn" type="button" style="width:100%">Order Bag on WhatsApp</button>
+    <p style="margin-top:12px;font-size:0.8rem;color:var(--muted);text-align:center">No account required. Review your
+      pre-filled order inside WhatsApp before sending.</p>
+  </dialog>
+
+  <dialog class="modal" id="addressDialog" aria-labelledby="addressTitle">
+    <button class="modal-close" data-close type="button" aria-label="Close">&times;</button>
+    <p class="eyebrow" style="margin-bottom:6px">Fast Checkout</p>
+    <h3 id="addressTitle" class="serif" style="font-size:1.9rem;color:var(--gold-bright)">Delivery Details</h3>
+    <form id="deliveryAddressForm" class="field-group">
+      <label>Your Name (optional)
+        <input type="text" id="customerName" maxlength="80" autocomplete="name" placeholder="Your name">
+      </label>
+      <label>Full Delivery Address
+        <textarea id="deliveryAddress" rows="4" maxlength="500" required autocomplete="street-address"
+          placeholder="House no, street, landmark, city, state &amp; PIN code"></textarea>
+      </label>
+      <p id="addressMsg" role="status" aria-live="polite" style="color:#f4b7c7;font-size:0.84rem;min-height:1.2em"></p>
+      <button class="btn btn-gold" type="submit">Continue to WhatsApp ↗</button>
+    </form>
+  </dialog>
+
+  <dialog class="modal modal-wide" id="quickViewDialog" aria-labelledby="qvTitle">
+    <button class="modal-close" data-close type="button" aria-label="Close">&times;</button>
+    <div id="quickViewBody"></div>
+  </dialog>
+
+  <button class="to-top" id="toTop" type="button" aria-label="Back to top">&uarr;</button>
+
+  <script src="script.js"></script>
+  <script src="enhance.js"></script>
+  <script src="chatbot.js"></script>
+</body>
+
+</html>

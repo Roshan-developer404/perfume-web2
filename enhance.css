@@ -1,0 +1,274 @@
+/* enhance.css - cinematic layer for Arabian Snail Perfumes (loads after style.css) */
+@property --u1 {
+  syntax: "<color>";
+  inherits: true;
+  initial-value: #0b0e0c
+}
+
+@property --u2 {
+  syntax: "<color>";
+  inherits: true;
+  initial-value: #14604a
+}
+
+.hero-arches {
+  transform: perspective(900px) rotateX(var(--rx, 0deg)) rotateY(var(--ry, 0deg));
+  transition: transform .25s ease-out;
+  transform-style: preserve-3d
+}
+
+.spray-modal {
+  width: min(820px, 100% - 24px)
+}
+
+.spray-stage,
+.uni-stage {
+  position: relative;
+  overflow: hidden;
+  border-radius: 18px;
+  border: 1px solid var(--line);
+  background: radial-gradient(ellipse at 60% 40%, var(--u2), var(--u1) 75%);
+  transition: --u1 .9s, --u2 .9s
+}
+
+.spray-stage {
+  aspect-ratio: 16/10;
+  margin-top: 12px
+}
+
+.spray-stage canvas,
+.uni-stage canvas {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+  z-index: 3
+}
+
+.spray-bottle {
+  position: absolute;
+  left: 50%;
+  top: 8%;
+  height: 84%;
+  aspect-ratio: .75/1;
+  transform: translateX(-10%);
+  transition: transform .5s cubic-bezier(.22, 1, .36, 1);
+  z-index: 2
+}
+
+.spray-bottle img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 12px;
+  box-shadow: 0 30px 60px rgba(0, 0, 0, .55)
+}
+
+.spray-bottle.focus {
+  transform: translateX(-10%) scale(1.06)
+}
+
+.spray-bottle.press {
+  transform: translateX(-10%) scale(1.06) translateY(7px);
+  transition-duration: .12s
+}
+
+.spray-caption {
+  text-align: center;
+  margin: 14px 0 6px;
+  font-family: var(--serif);
+  font-style: italic;
+  font-size: 1.25rem;
+  color: var(--ivory-soft);
+  min-height: 1.6em
+}
+
+.spray-chips {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 8px;
+  margin: 10px 0 16px
+}
+
+.universe {
+  background: #0a0d0b
+}
+
+.uni-tabs {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 8px;
+  margin-bottom: 22px
+}
+
+.uni-stage {
+  display: grid;
+  grid-template-columns: .8fr 1.2fr;
+  gap: 28px;
+  align-items: center;
+  padding: clamp(20px, 4vw, 44px);
+  min-height: 420px
+}
+
+.uni-stage img {
+  position: relative;
+  z-index: 2;
+  width: 100%;
+  max-width: 300px;
+  margin-inline: auto;
+  aspect-ratio: .8/1;
+  object-fit: cover;
+  border-radius: 999px 999px 14px 14px;
+  border: 1px solid rgba(244, 216, 152, .45);
+  box-shadow: 0 30px 70px rgba(0, 0, 0, .55);
+  animation: floatBottle 6s ease-in-out infinite
+}
+
+.uni-copy {
+  position: relative;
+  z-index: 4
+}
+
+.uni-copy h3 {
+  font-family: var(--serif);
+  font-size: clamp(2.2rem, 5vw, 3.6rem);
+  color: var(--gold-bright);
+  line-height: 1
+}
+
+.uni-copy p {
+  color: var(--ivory-soft);
+  margin: 12px 0
+}
+
+.uni-world {
+  font-family: var(--serif);
+  font-style: italic;
+  font-size: 1.2rem
+}
+
+.uni-copy .note-pills {
+  margin: 14px 0
+}
+
+.uni-copy .note-pill {
+  background: rgba(255, 255, 255, .12);
+  color: var(--gold-bright)
+}
+
+.heart {
+  position: absolute;
+  top: 12px;
+  right: 12px;
+  z-index: 5;
+  width: 38px;
+  height: 38px;
+  border-radius: 50%;
+  background: rgba(15, 19, 17, .78);
+  border: 1px solid rgba(244, 216, 152, .42);
+  color: var(--gold-bright);
+  font-size: 1.1rem;
+  display: grid;
+  place-items: center;
+  transition: transform .25s
+}
+
+.heart:hover {
+  transform: scale(1.12)
+}
+
+.heart[aria-pressed="true"] {
+  background: var(--sakura);
+  color: #3a1020
+}
+
+.recent {
+  margin-top: 44px;
+  text-align: center
+}
+
+.recent h3 {
+  font-family: var(--serif);
+  font-size: 1.6rem;
+  color: var(--ink-dark);
+  margin-bottom: 12px
+}
+
+.recent-row {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 10px
+}
+
+.recent-row button {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 5px 14px 5px 5px;
+  border-radius: 999px;
+  background: #fff;
+  border: 1px solid rgba(150, 112, 54, .3);
+  color: var(--ink-dark);
+  font-size: .82rem
+}
+
+.recent-row img {
+  width: 34px;
+  height: 42px;
+  object-fit: cover;
+  border-radius: 999px 999px 4px 4px
+}
+
+.finder-result.pop-in {
+  animation: modalIn .6s cubic-bezier(.22, 1, .36, 1)
+}
+
+.finder-hint {
+  color: var(--muted);
+  font-family: var(--serif);
+  font-style: italic;
+  font-size: 1.3rem;
+  grid-column: 1/-1;
+  text-align: center
+}
+
+@media(max-width:960px) {
+  .uni-stage {
+    grid-template-columns: 1fr;
+    text-align: center
+  }
+
+  .uni-copy .note-pills,
+  .uni-copy .button-row {
+    justify-content: center
+  }
+}
+
+@media(max-width:640px) {
+  .spray-stage {
+    aspect-ratio: 4/5
+  }
+
+  .spray-bottle {
+    left: 50%;
+    transform: translateX(-50%)
+  }
+
+  .spray-bottle.focus {
+    transform: translateX(-50%) scale(1.05)
+  }
+
+  .spray-bottle.press {
+    transform: translateX(-50%) scale(1.05) translateY(7px)
+  }
+}
+
+@media(prefers-reduced-motion:reduce) {
+  .hero-arches {
+    transform: none
+  }
+}
